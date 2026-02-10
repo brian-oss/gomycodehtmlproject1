@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="STYLE.CSS" />
+    <!-- Google Fonts: Roboto -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Home Section with Background Video -->
+      <section id="home" class="section home-section">
+        <!-- Background Video -->
+        <video autoplay muted loop id="bg-video">
+          <source src="media/video/background.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+
+        <!-- Content Overlay -->
+        <div class="home-content">
+          <img
+            src="media/image/passport.jpeg"
+            alt="My Profile Picture"
+            class="profile-img"
+          />
+          <h1>Hi, I'm BRIAN</h1>
+          <p>
+            As a dedicated
+            <span class="text-bold">web developer and freelancer</span>, I excel
+            in crafting visually striking and interactive websites. Currently
+            exploring the
+            <span class="text-bold">GomyCode Software Development Course</span>
+            to build scalable web solutions.
+          </p>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about-section">
+        <h2>About Me</h2>
+        <p>
+          I am a junior developer passionate about building web applications and
+          learning new technologies. With expertise in
+          <span class="text-bold">HTML, CSS, PHP, and modern frameworks</span>,
+          I create responsive, pixel-perfect designs that deliver excellent user
+          experiences.
+        </p>
+      </section>
+
+      <!-- Work Section -->
+      <section id="work" class="section work-section">
+        <h2>My Work</h2>
+
+        <!-- Technologies List -->
+        <div>
+          <h3>Technologies</h3>
+          <ul class="tech-list">
+            <li>Python</li>
+            <li>PHP</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Laravel</li>
+          </ul>
+        </div>
+
+        <!-- Projects Table -->
+        <table class="projects-table">
+          <thead>
+            <tr>
+              <th>Project</th>
+              <th>Description</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Video Template Marketplace</td>
+              <td>Video template marketplace with secure backend system.</td>
+              <td><a href="https://qonsistic.com/" target="_blank">View</a></td>
+            </tr>
+            <tr>
+              <td>Portfolio Website</td>
+              <td>My portfolio showcasing my skills.</td>
+              <td>
+                <a href="https://pamportfolio.netlify.app/" target="_blank"
+                  >View</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>Weather App</td>
+              <td>Displays live weather updates; deployed on Netlify.</td>
+              <td>
+                <a href="https://pamsweather.netlify.app/" target="_blank"
+                  >View</a
+                >
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Resume Section -->
+      <section id="resume" class="section resume-section">
+        <h2>Resume</h2>
+        <p>
+          Download my resume
+          <a href="media/files/resume.pdf" target="_blank">here</a>.
+        </p>
+
+        <!-- Audio Example -->
+        <audio controls>
+          <source src="media/audio/coding-night-112186.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section contact-section">
+        <h2>Contact Me</h2>
+
+        <!-- Contact Form -->
+        <form action="#" method="post">
+          <div class="form-row">
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Your Name"
+              required
+            />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your Email"
+              required
+            />
+          </div>
+
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Your Message"
+            required
+          ></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+      <p>Copyright © 2026 BRIAN BORO</p>
+      <nav class="social-icons">
+        <ul>
+          <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+          <li><a href="https://github.com/brian-oss" target="_blank">GitHub</a></li>
+          <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
